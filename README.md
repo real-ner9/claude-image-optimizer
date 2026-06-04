@@ -14,7 +14,7 @@ NFTS.png   3314x1920  2.5 MB   ->  gifts.webp  1280x346  53 KB   (-97.9%)
 ## Install
 
 ```bash
-claude plugin marketplace add NER9/claude-image-optimizer   # or the full git URL
+claude plugin marketplace add real-ner9/claude-image-optimizer   # or the full git URL
 claude plugin install image-optimizer@ner9-skills
 ```
 
