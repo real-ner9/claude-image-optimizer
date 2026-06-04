@@ -1,0 +1,14 @@
+{
+  "name": "ner9-skills",
+  "owner": { "name": "Savva (NER9)" },
+  "description": "Handy Claude Code skills.",
+  "plugins": [
+    {
+      "name": "image-optimizer",
+      "source": "./image-optimizer",
+      "description": "Trim, resize, and convert images to WebP — shrink asset weight in one command.",
+      "version": "0.1.0",
+      "keywords": ["images", "webp", "optimize", "assets"]
+    }
+  ]
+}

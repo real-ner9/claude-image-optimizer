@@ -1,0 +1,9 @@
+{
+  "name": "image-optimizer",
+  "displayName": "Image Optimizer",
+  "description": "Trim transparent borders, resize, and convert images to WebP — shrink asset weight 80-98% in one command. Self-installs sharp.",
+  "version": "0.1.0",
+  "author": { "name": "Savva (NER9)" },
+  "license": "MIT",
+  "keywords": ["images", "optimize", "compress", "webp", "resize", "assets", "sharp", "trim"]
+}
